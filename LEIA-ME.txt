@@ -1,0 +1,21 @@
+PORTFÓLIO — RAFAEL JULIANO BRAGA GUERRA
+
+ARQUIVOS
+- index.html: site completo, responsivo e sem dependências externas.
+
+PROJETOS NA SEÇÃO DE DESTAQUE
+- Neon Sales System: link para o arquivo ZIP no GitHub.
+- Prevenção de Golpes: link para a pasta do site no GitHub.
+- Projetos Web: link para o perfil do GitHub.
+
+PUBLICAR GRATUITAMENTE COM GITHUB PAGES
+1. Entre em https://github.com/ e crie um repositório público chamado rafael-juliano-portfolio.
+2. Envie o arquivo index.html para a raiz do repositório.
+3. Abra Settings > Pages.
+4. Em Build and deployment, selecione Deploy from a branch.
+5. Escolha Branch: main e Folder: /(root), depois clique em Save.
+6. Aguarde a publicação. O endereço será parecido com https://SEU-USUARIO.github.io/rafael-juliano-portfolio/
+7. No Instagram, abra Editar perfil > Links > Adicionar link externo e cole o endereço publicado.
+
+OBSERVAÇÃO
+O GitHub Pages hospeda gratuitamente sites estáticos. O link do projeto Prevenção de Golpes nesta versão aponta para os arquivos-fonte no GitHub; se você tiver um endereço de demonstração publicado e funcionando, poderá substituir o link no index.html.
